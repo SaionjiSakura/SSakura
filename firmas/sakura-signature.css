@@ -6,180 +6,155 @@
     --sig-cream: #f3ede5;
     --sig-pink: #ead9d5;
     --sig-gray: #a8a49c;
-
     position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 24px;
+    gap: 35px;
     width: 520px;
     max-width: 100%;
-    min-height: 190px;
+    min-height: 470px;
     margin: 20px auto;
-    padding: 22px 28px;
+    padding: 48px 42px;
     box-sizing: border-box;
     overflow: hidden;
-    background: var(--sig-cream);
-    border: 1px solid rgba(188, 143, 143, .35);
+    background: transparent;
     color: var(--sig-shadow);
 }
-
 .sakura-signature::before {
     content: "";
     position: absolute;
-    inset: 7px;
-    border: 1px solid rgba(188, 143, 143, .25);
+    inset: 8px;
+    border: 1px solid rgba(188, 143, 143, .58);
     pointer-events: none;
 }
-
 .sakura-signature::after {
-    content: "✧";
+    content: "";
     position: absolute;
-    top: 13px;
-    right: 19px;
-    color: var(--grupo-color);
-    font-size: 17px;
+    inset: 16px;
+    border: 1px solid rgba(188, 143, 143, .24);
+    pointer-events: none;
 }
-
 .sakura-signature__photos {
     position: relative;
-    flex: 0 0 145px;
-    height: 145px;
+    flex: 0 0 205px;
+    height: 205px;
 }
-
 .sakura-signature__photo {
     position: absolute;
-    padding: 5px;
+    padding: 7px;
     background: #fff;
     box-shadow: 0 3px 12px rgba(128, 78, 78, .12);
 }
-
 .sakura-signature__photo img {
     display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
-
 .sakura-signature__photo--main {
-    top: 5px;
-    left: 7px;
-    width: 91px;
-    height: 119px;
+    top: 4px;
+    left: 5px;
+    width: 100px;
+    height: 142px;
     transform: rotate(-5deg);
     z-index: 2;
 }
-
 .sakura-signature__photo--small {
-    right: 1px;
+    right: 3px;
     bottom: 4px;
-    width: 70px;
-    height: 85px;
+    width: 76px;
+    height: 110px;
     transform: rotate(7deg);
     z-index: 1;
 }
-
 .sakura-signature__flower {
     position: absolute;
-    right: 1px;
+    right: 0;
     top: 0;
     z-index: 3;
     color: var(--grupo-color);
-    font-size: 25px;
+    font-size: 23px;
 }
-
 .sakura-signature__content {
     position: relative;
     flex: 1;
     text-align: center;
     z-index: 2;
 }
-
 .sakura-signature__eyebrow {
     display: block;
-    margin-bottom: 1px;
+    margin-bottom: 54px;
     color: var(--sig-gray);
     font-family: 'Quicksand', sans-serif;
     font-size: 8px;
     letter-spacing: 3px;
     text-transform: uppercase;
 }
-
 .sakura-signature__name {
+    margin: 0;
     color: var(--grupo-color);
     font-family: 'Parisienne', cursive;
-    font-size: 59px;
-    line-height: 1.1;
-    text-shadow: 1px 2px 2px rgba(128, 78, 78, .12);
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1.15;
 }
-
 .sakura-signature__japanese {
-    margin-top: -1px;
+    display: block;
+    margin-top: 22px;
     color: var(--sig-shadow);
     font-family: serif;
     font-size: 12px;
     letter-spacing: 5px;
 }
-
-.sakura-signature__line {
-    width: 95px;
-    height: 1px;
-    margin: 12px auto 9px;
-    background: linear-gradient(to right, transparent, var(--grupo-color), transparent);
-}
-
-.sakura-signature__details {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 7px;
-    color: var(--sig-gray);
-    font-family: 'Quicksand', sans-serif;
-    font-size: 8px;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-}
-
-.sakura-signature__details i {
+.sakura-signature__divider {
+    margin: 25px auto 44px;
     color: var(--grupo-color);
-    font-size: 9px;
-    font-style: normal;
+    font-size: 16px;
 }
-
+.sakura-signature__words {
+    margin: 0;
+    color: var(--sig-shadow);
+    font-family: 'Quicksand', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: .3px;
+}
 .sakura-signature__date {
     display: block;
-    margin-top: 10px;
+    margin-top: 78px;
     color: var(--grupo-color);
     font-family: 'Cormorant Garamond', serif;
-    font-size: 11px;
-    letter-spacing: 3px;
+    font-size: 10px;
+    letter-spacing: 4px;
 }
-
-.sakura-signature__ornament {
-    position: absolute;
-    right: 17px;
-    bottom: 9px;
-    color: rgba(188, 143, 143, .45);
-    font-size: 24px;
-}
-
 @media (max-width: 480px) {
     .sakura-signature {
         gap: 12px;
-        padding: 20px 16px;
+        min-height: 360px;
+        padding: 38px 24px;
     }
-
     .sakura-signature__photos {
-        flex-basis: 105px;
-        transform: scale(.85);
+        flex-basis: 145px;
+        transform: scale(.8);
     }
-
+    .sakura-signature__eyebrow {
+        margin-bottom: 38px;
+        font-size: 6px;
+        letter-spacing: 2px;
+    }
     .sakura-signature__name {
-        font-size: 47px;
+        font-size: 38px;
     }
-
-    .sakura-signature__details {
-        gap: 4px;
-        font-size: 7px;
+    .sakura-signature__japanese {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+    .sakura-signature__words {
+        font-size: 10px;
+    }
+    .sakura-signature__date {
+        margin-top: 55px;
+        font-size: 9px;
     }
 }
