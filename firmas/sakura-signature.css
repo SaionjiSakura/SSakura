@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Parisienne&display=swap');
+
+.sakura-signature{--grupo-color:#bc8f8f;--sig-shadow:#804e4e;position:relative;display:flex;align-items:center;gap:28px;width:460px;max-width:95%;min-height:190px;margin:20px auto;padding:20px 28px;box-sizing:border-box;background:transparent!important;color:var(--sig-shadow);overflow:hidden}
+.sakura-photo{position:relative;z-index:2;display:block;flex:0 0 120px;width:120px;height:155px;padding:4px;box-sizing:border-box;border:1px solid var(--grupo-color);object-fit:cover;transform:rotate(-4deg)}
+.sakura-info{position:relative;z-index:2;flex:1;min-width:0}
+.sakura-name{display:block;margin:0;color:var(--grupo-color);font:400 58px/1.1 'Parisienne',cursive;white-space:nowrap}
+.sakura-japanese{display:block;margin:8px 0 0 8px;color:var(--sig-shadow);font:11px serif;letter-spacing:3px}
+.sakura-blossom{position:absolute;z-index:3;left:4px;bottom:-8px;width:150px;height:145px;object-fit:contain;object-position:left bottom;pointer-events:none}
+@media(max-width:420px){.sakura-signature{gap:18px;padding:15px}.sakura-photo{flex-basis:100px;width:100px;height:130px}.sakura-name{font-size:45px}.sakura-blossom{width:120px;height:120px}}
