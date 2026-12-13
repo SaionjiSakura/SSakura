@@ -5,3 +5,100 @@
 .sf-nombre{font-family:'Parisienne',cursive;font-size:58px;line-height:1.2;color:var(--grupo-color);margin:0}
 .sf-jp{font-family:serif;font-size:11px;letter-spacing:3px;color:var(--sig-shadow);margin-top:5px}
 .sf-flor{position:absolute;right:15px;top:10px;color:var(--grupo-color);font-size:15px}
+
+
+
+.sakura-firma {
+  width: 400px;
+  max-width: 95%;
+  margin: 20px auto;
+  padding: 15px 20px;
+  box-sizing: border-box;
+  background: transparent !important;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  position: relative;
+  color: var(--sig-shadow);
+}
+
+/* Cerezos asomándose detrás de la esquina superior derecha de la foto */
+.sakura-firma::before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 96px;
+  width: 140px;
+  height: 95px;
+  pointer-events: none;
+  z-index: 0;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 120'%3E%3Cpath d='M6 94 Q58 58 148 34' stroke='%238c6d68' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3Cpath d='M68 62 Q92 42 114 44' stroke='%238c6d68' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3Cg transform='translate(38,72)'%3E%3Ccircle cx='0' cy='-9' r='7' fill='%23f7cbd2'/%3E%3Ccircle cx='8.5' cy='-3' r='7' fill='%23f9d6dc'/%3E%3Ccircle cx='5.2' cy='7.5' r='7' fill='%23f4bcc6'/%3E%3Ccircle cx='-5.2' cy='7.5' r='7' fill='%23f7cbd2'/%3E%3Ccircle cx='-8.5' cy='-3' r='7' fill='%23f9d6dc'/%3E%3Ccircle cx='0' cy='0' r='3' fill='%23d47a8a'/%3E%3C/g%3E%3Cg transform='translate(82,48) scale(1.15)'%3E%3Ccircle cx='0' cy='-9' r='7' fill='%23f9d6dc'/%3E%3Ccircle cx='8.5' cy='-3' r='7' fill='%23f7cbd2'/%3E%3Ccircle cx='5.2' cy='7.5' r='7' fill='%23f9d6dc'/%3E%3Ccircle cx='-5.2' cy='7.5' r='7' fill='%23f4bcc6'/%3E%3Ccircle cx='-8.5' cy='-3' r='7' fill='%23f7cbd2'/%3E%3Ccircle cx='0' cy='0' r='3' fill='%23d47a8a'/%3E%3C/g%3E%3Cg transform='translate(118,41) scale(0.85)'%3E%3Ccircle cx='0' cy='-9' r='7' fill='%23f7cbd2'/%3E%3Ccircle cx='8.5' cy='-3' r='7' fill='%23f9d6dc'/%3E%3Ccircle cx='5.2' cy='7.5' r='7' fill='%23f7cbd2'/%3E%3Ccircle cx='-5.2' cy='7.5' r='7' fill='%23f4bcc6'/%3E%3Ccircle cx='-8.5' cy='-3' r='7' fill='%23f9d6dc'/%3E%3Ccircle cx='0' cy='0' r='3' fill='%23d47a8a'/%3E%3C/g%3E%3Cellipse cx='148' cy='34' rx='6' ry='3.5' transform='rotate(-15 148 34)' fill='%23f4bcc6'/%3E%3Cellipse cx='164' cy='26' rx='4.5' ry='2.5' transform='rotate(20 164 26)' fill='%23f7cbd2'/%3E%3Cellipse cx='106' cy='76' rx='5' ry='2.8' transform='rotate(35 106 76)' fill='%23f4bcc6'/%3E%3Cellipse cx='138' cy='62' rx='4' ry='2.2' transform='rotate(-25 138 62)' fill='%23f9d6dc'/%3E%3C/svg%3E");
+}
+
+/* Cerezos asomándose detrás de la esquina inferior izquierda de la foto */
+.sakura-firma::after {
+  content: "";
+  position: absolute;
+  bottom: 4px;
+  left: 4px;
+  width: 112px;
+  height: 75px;
+  pointer-events: none;
+  z-index: 0;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 100'%3E%3Cpath d='M14 42 Q54 62 118 78' stroke='%238c6d68' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3Cg transform='translate(44,54) scale(0.95)'%3E%3Ccircle cx='0' cy='-9' r='7' fill='%23f7cbd2'/%3E%3Ccircle cx='8.5' cy='-3' r='7' fill='%23f9d6dc'/%3E%3Ccircle cx='5.2' cy='7.5' r='7' fill='%23f4bcc6'/%3E%3Ccircle cx='-5.2' cy='7.5' r='7' fill='%23f7cbd2'/%3E%3Ccircle cx='-8.5' cy='-3' r='7' fill='%23f9d6dc'/%3E%3Ccircle cx='0' cy='0' r='3' fill='%23d47a8a'/%3E%3C/g%3E%3Cg transform='translate(78,66) scale(0.75)'%3E%3Ccircle cx='0' cy='-9' r='7' fill='%23f9d6dc'/%3E%3Ccircle cx='8.5' cy='-3' r='7' fill='%23f7cbd2'/%3E%3Ccircle cx='5.2' cy='7.5' r='7' fill='%23f7cbd2'/%3E%3Ccircle cx='-5.2' cy='7.5' r='7' fill='%23f4bcc6'/%3E%3Ccircle cx='-8.5' cy='-3' r='7' fill='%23f9d6dc'/%3E%3Ccircle cx='0' cy='0' r='3' fill='%23d47a8a'/%3E%3C/g%3E%3Cellipse cx='122' cy='79' rx='5' ry='2.8' transform='rotate(18 122 79)' fill='%23f4bcc6'/%3E%3Cellipse cx='24' cy='82' rx='4.5' ry='2.5' transform='rotate(-30 24 82)' fill='%23f7cbd2'/%3E%3C/svg%3E");
+}
+
+.sf-foto {
+  width: 110px;
+  height: 135px;
+  flex-shrink: 0;
+  padding: 4px;
+  border: 1px solid var(--grupo-color);
+  box-sizing: border-box;
+  transform: rotate(-3deg);
+  position: relative;
+  z-index: 1;
+}
+
+.sf-foto img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.sf-info {
+  flex: 1;
+  text-align: left;
+  position: relative;
+  z-index: 1;
+}
+
+.sf-nombre {
+  font-family: 'Parisienne', cursive;
+  font-size: 58px;
+  line-height: 1.2;
+  color: var(--grupo-color);
+  margin: 0;
+}
+
+.sf-jp {
+  font-family: serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--sig-shadow);
+  margin-top: 5px;
+}
+
+.sf-flor {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  color: var(--grupo-color);
+  font-size: 15px;
+  z-index: 1;
+}
