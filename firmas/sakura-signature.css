@@ -1,9 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Parisienne&display=swap');
 
-.sakura-signature{--grupo-color:#bc8f8f;--sig-shadow:#804e4e;position:relative;display:flex;align-items:center;gap:28px;width:460px;max-width:95%;min-height:190px;margin:20px auto;padding:20px 28px;box-sizing:border-box;background:transparent!important;color:var(--sig-shadow);overflow:hidden}
-.sakura-photo{position:relative;z-index:2;display:block;flex:0 0 120px;width:120px;height:155px;padding:4px;box-sizing:border-box;border:1px solid var(--grupo-color);object-fit:cover;transform:rotate(-4deg)}
-.sakura-info{position:relative;z-index:2;flex:1;min-width:0}
-.sakura-name{display:block;margin:0;color:var(--grupo-color);font:400 58px/1.1 'Parisienne',cursive;white-space:nowrap}
-.sakura-japanese{display:block;margin:8px 0 0 8px;color:var(--sig-shadow);font:11px serif;letter-spacing:3px}
-.sakura-blossom{position:absolute;z-index:3;left:4px;bottom:-8px;width:150px;height:145px;object-fit:contain;object-position:left bottom;pointer-events:none}
-@media(max-width:420px){.sakura-signature{gap:18px;padding:15px}.sakura-photo{flex-basis:100px;width:100px;height:130px}.sakura-name{font-size:45px}.sakura-blossom{width:120px;height:120px}}
+.sakura-signature{--grupo-color:#bc8f8f;--sig-shadow:#804e4e;position:relative;isolation:isolate;display:flex;align-items:center;gap:58px;width:900px;max-width:100%;min-height:405px;margin:18px auto;padding:42px 54px;box-sizing:border-box;background:transparent!important;color:var(--sig-shadow);overflow:hidden}
+.sakura-photo-wrap{position:relative;z-index:2;flex:0 0 235px;width:235px;height:315px;margin-left:18px;transform:rotate(-4deg)}
+.sakura-photo{display:block;width:100%;height:100%;padding:7px;box-sizing:border-box;border:1px solid var(--grupo-color);background:#fff;object-fit:cover;box-shadow:0 2px 7px #804e4e22}
+.sakura-info{position:relative;z-index:2;flex:1;min-width:0;margin-top:-6px}
+.sakura-name{display:block;margin:0;color:var(--grupo-color);font:400 150px/.95 'Parisienne',cursive;white-space:nowrap;text-shadow:1px 1px 0 #804e4e22}
+.sakura-japanese{display:block;margin:22px 0 0 28px;color:var(--sig-shadow);font:25px/1.2 serif;letter-spacing:9px}
+.sakura-florals{position:absolute;z-index:1;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.sakura-florals .branch{fill:none;stroke:#9d756d;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.sakura-florals .twig{fill:none;stroke:#b58a80;stroke-width:3;stroke-linecap:round}
+.sakura-florals .petal{fill:#edc5c7;stroke:#c58f96;stroke-width:1.5}
+.sakura-florals .center{fill:#c99575}
+.sakura-florals .vein{fill:none;stroke:#d8a3a6;stroke-width:1;stroke-linecap:round}
+@media(max-width:680px){.sakura-signature{gap:25px;min-height:300px;padding:30px 20px}.sakura-photo-wrap{flex-basis:145px;width:145px;height:205px;margin-left:8px}.sakura-name{font-size:clamp(54px,12vw,88px)}.sakura-japanese{font-size:15px;letter-spacing:4px;margin:14px 0 0 8px}.sakura-florals{opacity:.9}}
+@media(max-width:420px){.sakura-signature{gap:15px;min-height:245px;padding:22px 12px}.sakura-photo-wrap{flex-basis:112px;width:112px;height:160px;margin-left:4px}.sakura-name{font-size:48px}.sakura-japanese{font-size:11px;letter-spacing:2px;margin-top:10px}}
